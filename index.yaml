@@ -3,11 +3,11 @@ entries:
   edgegate:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-04-02T23:23:10.888864-06:00"
+    created: "2026-04-03T23:45:42.564618-06:00"
     description: EdgeGate Gateway API controller
-    digest: 23062b028b48b3dadc84568c2f575ed6e2833a25a514514b9727917c5879a41f
+    digest: e8aa81a1b51c3dd8bf2f0e799faef9da1122abfaab8389804d828b499f84c6a2
     name: edgegate
     urls:
     - https://bohdanzinchenkodev.github.io/edgegate-chart/edgegate-0.1.0.tgz
     version: 0.1.0
-generated: "2026-04-02T23:23:10.888669-06:00"
+generated: "2026-04-03T23:45:42.564427-06:00"
